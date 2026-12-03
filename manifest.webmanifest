@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "نور الأقصى",
+  "short_name": "نور الأقصى",
+  "description": "تطبيق تعليمي تفاعلي للتعريف بالمسجد الأقصى المبارك وفلسطين، بمسار للأطفال ومسار للكبار، واختبارات ودروس وخط زمني.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b2350",
+  "theme_color": "#0b2350",
+  "categories": ["education", "books", "kids"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
