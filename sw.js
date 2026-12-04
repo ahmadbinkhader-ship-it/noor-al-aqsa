@@ -1,5 +1,5 @@
 // Offline support for Noor Al-Aqsa: the app keeps working without internet after the first visit.
-const CACHE = 'noor-aqsa-v1';
+const CACHE = 'noor-aqsa-v2';
 const CORE = ['./', './index.html', './manifest.webmanifest', './privacy.html',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
 
